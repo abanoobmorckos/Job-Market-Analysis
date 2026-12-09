@@ -1,0 +1,9 @@
+# Data (copied from the AI Job Hunter database, never committed)
+data/
+*.db
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
