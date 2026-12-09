@@ -1,0 +1,23 @@
+kind,currency,period,title_family,postings,out_of,avg_low,avg_high,lowest,highest
+any salary text,,,,64,1247.0,,,,
+structured,USD,hourly,AI Data Annotation,10,,69.0,91.0,15.0,150.0
+structured,USD,hourly,Non-data roles,8,,45.0,69.0,5.0,140.0
+structured,USD,hourly,ML / AI Engineer,6,,68.0,108.0,60.0,120.0
+structured,USD,annual,ML / AI Engineer,3,,54667.0,66333.0,25000.0,89000.0
+structured,USD,hourly,Data Scientist,3,,120.0,173.0,60.0,280.0
+structured,USD,monthly,Non-data roles,3,,317.0,383.0,200.0,500.0
+structured,EUR,annual,Non-data roles,2,,108665.0,120700.0,77330.0,160000.0
+structured,EUR,monthly,Data Engineer,2,,2850.0,3150.0,2800.0,3200.0
+structured,USD,annual,Data Analyst,2,,75000.0,85000.0,70000.0,85000.0
+structured,USD,hourly,Data Analyst,2,,63.0,108.0,45.0,160.0
+structured,EUR,annual,Data Analyst,1,,49000.0,52000.0,49000.0,52000.0
+structured,EUR,annual,Data Scientist,1,,35000.0,35000.0,35000.0,35000.0
+structured,EUR,annual,ML / AI Engineer,1,,96000.0,120000.0,96000.0,120000.0
+structured,EUR,hourly,Data Analyst,1,,29.0,33.0,29.0,33.0
+structured,EUR,hourly,Data Engineer,1,,40.0,45.0,40.0,45.0
+structured,PLN,monthly,AI & Automation,1,,17000.0,17000.0,17000.0,17000.0
+structured,USD,annual,Data Scientist,1,,3000.0,4000.0,3000.0,4000.0
+structured,USD,annual,Non-data roles,1,,185000.0,225000.0,185000.0,225000.0
+structured,USD,hourly,Data Engineer,1,,80.0,80.0,80.0,80.0
+structured,USD,monthly,AI & Automation,1,,1500.0,2500.0,1500.0,2500.0
+structured,USD,monthly,ML / AI Engineer,1,,2500.0,4000.0,2500.0,4000.0

@@ -1,0 +1,33 @@
+metric,k,n,pct,ci95_low,ci95_high,note
+postings with a description,715,1247.0,57.3,54.6,60.1,
+data / AI roles among all postings,473,1247.0,37.9,35.3,40.7,
+data / AI roles among postings open to Egypt,266,589.0,45.2,41.2,49.2,
+data / AI roles among postings open to UAE,147,300.0,49.0,43.4,54.6,
+data / AI roles among postings open to Cyprus,263,590.0,44.6,40.6,48.6,
+data / AI postings mentioning Python,181,327.0,55.4,49.9,60.6,
+data / AI postings mentioning SQL,94,327.0,28.7,24.1,33.9,
+data / AI postings mentioning LLMs / Generative AI,115,327.0,35.2,30.2,40.5,
+data / AI postings mentioning Machine Learning,108,327.0,33.0,28.2,38.3,
+data / AI postings mentioning Excel,21,327.0,6.4,4.2,9.6,
+data / AI postings mentioning Power BI,17,327.0,5.2,3.3,8.2,
+data / AI postings mentioning Tableau,12,327.0,3.7,2.1,6.3,
+data / AI postings mentioning Statistics,41,327.0,12.5,9.4,16.6,
+data / AI postings mentioning any AI / ML skill,195,327.0,59.6,54.2,64.8,
+data / AI postings mentioning LLM / GenAI / agents / RAG,132,327.0,40.4,35.2,45.8,
+entry level among Egypt data / AI postings with a known level,16,182.0,8.8,5.5,13.8,
+senior among Egypt data / AI postings with a known level,114,182.0,62.6,55.4,69.3,
+entry level among UAE data / AI postings with a known level,5,104.0,4.8,2.1,10.8,
+senior among UAE data / AI postings with a known level,50,104.0,48.1,38.7,57.6,
+entry level among Cyprus data / AI postings with a known level,13,177.0,7.3,4.3,12.2,
+senior among Cyprus data / AI postings with a known level,102,177.0,57.6,50.3,64.7,
+described data / AI postings that state years of experience,103,327.0,31.5,26.7,36.7,
+postings with any salary information,64,1247.0,5.1,4.0,6.5,
+Data Analyst postings mentioning SQL,19,26.0,73.1,53.9,86.3,n < 30: indicative only
+Data Analyst postings mentioning Data Analysis,14,26.0,53.8,35.5,71.2,n < 30: indicative only
+Data Analyst postings mentioning Data Visualization,13,26.0,50.0,32.1,67.9,n < 30: indicative only
+Data Analyst postings mentioning Python,13,26.0,50.0,32.1,67.9,n < 30: indicative only
+Data Analyst postings mentioning Excel,9,26.0,34.6,19.4,53.8,n < 30: indicative only
+Data Analyst postings mentioning Looker,9,26.0,34.6,19.4,53.8,n < 30: indicative only
+Data Analyst postings mentioning Power BI,6,26.0,23.1,11.0,42.1,n < 30: indicative only
+Data Analyst postings mentioning Tableau,6,26.0,23.1,11.0,42.1,n < 30: indicative only
+Data Analyst postings open to Egypt,16,,,,,"2 on-site in Egypt, 14 remote"

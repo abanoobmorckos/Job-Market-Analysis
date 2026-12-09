@@ -1,0 +1,47 @@
+rank_in_data_roles,skill,skill_group,data_ai_postings,pct_of_data_ai,all_postings,pct_of_all,n_data_ai_described,n_all_described
+1,Python,Programming,181,55.4,300,42.0,327,715
+2,LLMs / Generative AI,AI / LLM,115,35.2,166,23.2,327,715
+3,Machine Learning,AI / LLM,108,33.0,149,20.8,327,715
+4,SQL,Data,94,28.7,161,22.5,327,715
+5,AWS,Cloud / DevOps,62,19.0,117,16.4,327,715
+6,Git,Cloud / DevOps,54,16.5,112,15.7,327,715
+7,AI Agents,AI / LLM,53,16.2,89,12.4,327,715
+8,Data Analysis,Data,46,14.1,75,10.5,327,715
+9,Data Visualization,BI tools,44,13.5,69,9.7,327,715
+10,Statistics,Data,41,12.5,48,6.7,327,715
+11,Google Cloud,Cloud / DevOps,38,11.6,57,8.0,327,715
+11,Azure,Cloud / DevOps,38,11.6,55,7.7,327,715
+13,Kubernetes,Cloud / DevOps,37,11.3,114,15.9,327,715
+14,ETL,Data engineering,35,10.7,40,5.6,327,715
+14,PyTorch,Python libraries,35,10.7,36,5.0,327,715
+16,Docker,Cloud / DevOps,28,8.6,66,9.2,327,715
+17,NLP,AI / LLM,26,8.0,44,6.2,327,715
+18,Spark,Data engineering,24,7.3,31,4.3,327,715
+18,TensorFlow,Python libraries,24,7.3,25,3.5,327,715
+20,TypeScript,Programming,23,7.0,96,13.4,327,715
+21,Excel,BI tools,21,6.4,33,4.6,327,715
+21,Deep Learning,AI / LLM,21,6.4,23,3.2,327,715
+21,RAG,AI / LLM,21,6.4,22,3.1,327,715
+24,PostgreSQL,Data engineering,20,6.1,83,11.6,327,715
+24,Airflow,Data engineering,20,6.1,22,3.1,327,715
+26,JavaScript,Programming,18,5.5,66,9.2,327,715
+27,Power BI,BI tools,17,5.2,18,2.5,327,715
+28,Snowflake,Data engineering,15,4.6,26,3.6,327,715
+28,LangChain,AI / LLM,15,4.6,16,2.2,327,715
+28,Scikit-learn,Python libraries,15,4.6,15,2.1,327,715
+31,BigQuery,Data engineering,14,4.3,17,2.4,327,715
+31,dbt,Data engineering,14,4.3,16,2.2,327,715
+33,Looker,BI tools,13,4.0,13,1.8,327,715
+34,Java,Programming,12,3.7,50,7.0,327,715
+34,Tableau,BI tools,12,3.7,13,1.8,327,715
+36,MySQL,Data engineering,11,3.4,22,3.1,327,715
+37,Pandas,Python libraries,10,3.1,10,1.4,327,715
+38,NumPy,Python libraries,7,2.1,7,1.0,327,715
+39,Computer Vision,AI / LLM,6,1.8,8,1.1,327,715
+40,n8n,Automation,4,1.2,6,0.8,327,715
+41,Google Sheets,BI tools,3,0.9,5,0.7,327,715
+41,Zapier,Automation,3,0.9,5,0.7,327,715
+41,RPA,Automation,3,0.9,3,0.4,327,715
+44,DAX,BI tools,2,0.6,2,0.3,327,715
+45,Make,Automation,1,0.3,1,0.1,327,715
+45,Power Query,BI tools,1,0.3,1,0.1,327,715

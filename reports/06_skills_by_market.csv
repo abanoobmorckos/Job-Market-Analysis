@@ -1,0 +1,25 @@
+market,n,rank,skill,postings,pct
+AE,147,1,Python,77,52.4
+AE,147,2,LLMs / Generative AI,57,38.8
+AE,147,3,Machine Learning,44,29.9
+AE,147,4,SQL,27,18.4
+AE,147,5,AI Agents,20,13.6
+AE,147,6,Statistics,20,13.6
+AE,147,7,AWS,19,12.9
+AE,147,8,Git,16,10.9
+CY,263,1,Python,132,50.2
+CY,263,2,LLMs / Generative AI,93,35.4
+CY,263,3,Machine Learning,87,33.1
+CY,263,4,SQL,65,24.7
+CY,263,5,AWS,48,18.3
+CY,263,6,Git,42,16.0
+CY,263,7,AI Agents,37,14.1
+CY,263,8,Data Analysis,33,12.5
+EG,185,1,Python,101,54.6
+EG,185,2,Machine Learning,71,38.4
+EG,185,3,LLMs / Generative AI,67,36.2
+EG,185,4,SQL,51,27.6
+EG,185,5,Statistics,31,16.8
+EG,185,6,AWS,30,16.2
+EG,185,7,Data Analysis,30,16.2
+EG,185,8,Git,26,14.1

@@ -1,0 +1,49 @@
+title_family,n,rank,skill,postings,pct
+ML / AI Engineer,100,1,Python,65,65.0
+ML / AI Engineer,100,2,LLMs / Generative AI,61,61.0
+ML / AI Engineer,100,3,Machine Learning,49,49.0
+ML / AI Engineer,100,4,AI Agents,34,34.0
+ML / AI Engineer,100,5,PyTorch,25,25.0
+ML / AI Engineer,100,6,AWS,21,21.0
+AI Data Annotation,76,1,LLMs / Generative AI,34,44.7
+AI Data Annotation,76,2,Machine Learning,14,18.4
+AI Data Annotation,76,3,NLP,7,9.2
+AI Data Annotation,76,4,Python,5,6.6
+AI Data Annotation,76,5,PyTorch,4,5.3
+AI Data Annotation,76,6,TensorFlow,4,5.3
+Data Engineer,38,1,SQL,27,71.1
+Data Engineer,38,2,Python,26,68.4
+Data Engineer,38,3,ETL,19,50.0
+Data Engineer,38,4,Spark,16,42.1
+Data Engineer,38,5,AWS,15,39.5
+Data Engineer,38,6,Git,13,34.2
+Python Developer,35,1,Python,35,100.0
+Python Developer,35,2,Kubernetes,11,31.4
+Python Developer,35,3,AWS,10,28.6
+Python Developer,35,4,Git,10,28.6
+Python Developer,35,5,Docker,7,20.0
+Python Developer,35,6,PostgreSQL,7,20.0
+Data Scientist,28,1,Machine Learning,27,96.4
+Data Scientist,28,2,Python,27,96.4
+Data Scientist,28,3,SQL,21,75.0
+Data Scientist,28,4,Statistics,18,64.3
+Data Scientist,28,5,Data Analysis,11,39.3
+Data Scientist,28,6,Data Visualization,11,39.3
+Data Analyst,26,1,SQL,19,73.1
+Data Analyst,26,2,Data Analysis,14,53.8
+Data Analyst,26,3,Data Visualization,13,50.0
+Data Analyst,26,4,Python,13,50.0
+Data Analyst,26,5,Excel,9,34.6
+Data Analyst,26,6,Looker,9,34.6
+AI & Automation,19,1,Python,9,47.4
+AI & Automation,19,2,Git,7,36.8
+AI & Automation,19,3,JavaScript,7,36.8
+AI & Automation,19,4,LLMs / Generative AI,6,31.6
+AI & Automation,19,5,Zapier,3,15.8
+AI & Automation,19,6,AI Agents,2,10.5
+BI / Reporting,5,1,SQL,4,80.0
+BI / Reporting,5,2,Data Visualization,3,60.0
+BI / Reporting,5,3,Power BI,3,60.0
+BI / Reporting,5,4,Data Analysis,2,40.0
+BI / Reporting,5,5,AWS,1,20.0
+BI / Reporting,5,6,DAX,1,20.0

@@ -1,0 +1,3 @@
+check,note,n,family_correct,family_accuracy_pct,data_role_predicted,data_role_true,data_role_precision_pct,data_role_recall_pct
+spot_check_round1,"random 50, rules before fixes",50,46,92.0,18,17,94.4,100.0
+spot_check_round2,"fresh random 50, after round-1 fixes",50,45,90.0,20,21,95.0,90.5

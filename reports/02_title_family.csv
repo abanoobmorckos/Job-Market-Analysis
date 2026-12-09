@@ -1,8 +1,11 @@
-title_family,postings,share_pct,from_linkedin_alerts,from_remote_boards
-Software / Other Engineering,397,43.1,133,264
-Other (non-tech),312,33.9,248,64
-Data Science / ML / AI,141,15.3,93,48
-Data Engineering,24,2.6,20,4
-Data Analyst / BI,23,2.5,23,0
-Python Developer,16,1.7,3,13
-Automation,8,0.9,6,2
+title_family,is_data_role,postings,share_pct,with_description,onsite_alerts,remote_boards
+Software / Other Engineering,0,426,34.2,304,117,309
+Other (non-tech),0,348,27.9,84,264,84
+ML / AI Engineer,1,184,14.8,100,82,102
+AI Data Annotation,1,77,6.2,76,1,76
+Data Engineer,1,60,4.8,38,22,38
+Data Analyst,1,42,3.4,26,16,26
+Data Scientist,1,41,3.3,28,12,29
+Python Developer,1,38,3.0,35,3,35
+AI & Automation,1,24,1.9,19,5,19
+BI / Reporting,1,7,0.6,5,2,5
